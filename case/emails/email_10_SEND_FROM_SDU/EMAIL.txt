@@ -1,0 +1,8 @@
+NOTE: Send this email from your SDU address, NOT from your ScanDocs Gmail.
+
+From:    Your SDU address
+To:      Your SDU address
+Subject: Invoice | Nordic Office Supply | 10470
+Text:    Please find the attached document.
+
+Attach:  scan_0010.pdf

@@ -1,0 +1,6 @@
+From:    Your ScanDocs Gmail address
+To:      Your SDU address
+Subject: Invoice | Funen Energy | 2026-1187
+Text:    Please find the attached document.
+
+Attach:  scan_0002.pdf

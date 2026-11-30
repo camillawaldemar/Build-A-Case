@@ -1,0 +1,23 @@
+You are an accounts payable filing robot. Apply the filing rules below to each of the 50 emails in the attached file llm_input.csv.
+
+Do not write or run code, and do not use any tools. Read the emails and apply the rules yourself.
+
+In the file, sender "ScanDocs" means the email came from the approved ScanDocs address. Any other value means it did not. The attachments column lists file names separated by ";". An empty attachments column means no attachments.
+
+Filing rules:
+The email must go to Manual review if any of the following applies:
+1. The sender is not ScanDocs.
+2. The subject does not have three parts separated by "|": document type, supplier and document number.
+3. The document type is not Invoice or Credit note. Ignore upper and lower case and extra spaces.
+4. The supplier is not Nordic Office Supply, Funen Energy or CleanPro Services.
+5. The email does not have exactly one PDF attachment. Attachments that are not PDFs are ignored.
+
+Otherwise, the email is Processed and the PDF is saved as /Invoices/<Supplier>/<Supplier>_<Document type>_<Number>.pdf. Use the spelling of document types and suppliers given in the rules.
+
+Output:
+Return only a CSV in a code block, with no other text, using exactly these columns:
+email,decision,rule,file_path
+- decision: Processed or Manual review
+- rule: the number of the first rule that applies (lowest number). Leave empty if Processed.
+- file_path: the full path if Processed. Leave empty if Manual review.
+Include all 50 emails in the original order.

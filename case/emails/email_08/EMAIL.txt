@@ -1,0 +1,6 @@
+From:    Your ScanDocs Gmail address
+To:      Your SDU address
+Subject: Invoice | Builder Bros ApS | 774
+Text:    Please find the attached document.
+
+Attach:  scan_0008.pdf
