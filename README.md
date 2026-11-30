@@ -9,11 +9,10 @@ Students build a rule-based robot that files supplier invoices from an Outlook i
 - `case/`: everything the students need. Start with `case/CASE.md`.
 - `worked_solution/`: my prompt and the three LLM runs from Task 4. The full solution, including screenshots of the flow, is in the appendix of my submission.
 
-## Requirements
+## What you need
 
-- An SDU account (Power Automate, Outlook and OneDrive)
-- A free Gmail account
-- No programming skills or paid licences
+- An SDU account (for Power Automate, Outlook and OneDrive)
+- A Gmail account created for the case.
 
 ## Sources
 
